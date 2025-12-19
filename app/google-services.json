@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637787754137",
+    "project_id": "airsense-f55f7",
+    "storage_bucket": "airsense-f55f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637787754137:android:0e029a08ad90d0066ef208",
+        "android_client_info": {
+          "package_name": "com.example.aplicacinairsense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqetKGlxpXCVjAsoS1irQTDUozI_aT4QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
